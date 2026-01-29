@@ -17,4 +17,5 @@
 | Jay Grieve | Intel Core i5-8257U | Intel Iris Plus 645 | 40 min for 2 epochs | 0.1hz |
 | Teo Zhi Hao (Zach) | Apple M1 | Apple M1 (integrated | ~12 mins for 2 epochs | 0.5hz on Macbook Air|
 | Xiaoyi Liu | Apple M1 Pro | CPU (mps did not work) | ~12mins (2 epochs) | 1.0hz |
+| Haosheng Wang | Intel i7-10875H| CPU | ~12minb for 1 epoch | 0.5hz |
 
