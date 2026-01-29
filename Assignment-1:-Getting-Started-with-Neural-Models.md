@@ -4,4 +4,5 @@
 |  Ivy He |     Intel(R) Core(TM) i9-13900KF   |    NVIDIA GeForce RTX 4080   |  97s for 10 epochs       |       0.9hz on MacBookPro(M3Pro)      |
 | Haodong Zhang | Apple M2 (8 Cores) | Apple M2 GPU (integrated) | ~13mins for 2 epochs | 0.8hz on MacBook Air|
 | Kenichi Maeda | Apple M4 (10 Cores) | Apple M4 GPU (integrated) | ~10mins for 2 epochs | 1.0hz on MacBook Air|
-| Simin Liu | Apple M3 (8 Cores) | Apple M3 GPU (integrated) | ~11mins for 2 epochs | 1.0hz on MacBook Pro | 
+| Simin Liu | Apple M3 (8 Cores) | Apple M3 GPU (integrated) | ~11mins for 2 epochs | 1.0hz on MacBook Pro |
+| Madeleine Fenner | Apple M4 (10 Cores) | Apple M4 GPU (integrated) | ~ 8hrs for 2 epochs Macbook Pro CPU \  ~ 2 mins for 2 epochs Google Colab T4| 1.0hz on MacBook Pro| 
