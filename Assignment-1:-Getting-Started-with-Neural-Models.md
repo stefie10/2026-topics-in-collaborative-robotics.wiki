@@ -24,3 +24,4 @@
 | Jiajie Feng | Apple M4 Pro (14cores) | Apple M4 Pro GPU | 2 mins for 2 epochs in Google Colab A100/ 183 mins for 2 epochs on MacBook| 0.0062hz on MacBook Pro(GPU)/2.2HZ on MacBook Pro(CPU)  |
 | Yuxin Ni | Apple M1 Max (32 GB) | CPU (mps did not work) | 0:04:49 + 0:04:50 = ~10 mins for 2 epochs | 1.0hz on MacBook Pro|
 | Tabby Oanda | Apple M series | Apple M2 GPU | ~20mins for 2 epochs | ~0.4hz |
+| Jingcheng Ni | Apple M2 pro | Colab T4 GPU | ~76s for 2 epochs | lower than 1hz on MacBook Pro |
