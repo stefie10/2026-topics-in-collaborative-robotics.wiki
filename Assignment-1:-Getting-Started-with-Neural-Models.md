@@ -9,3 +9,4 @@
 | Sophia Yang | Apple M2 (8 Cores) | Apple M2 GPU (integrated) | ~33mins for 2 epochs | 0.5hz on MacBook Pro |
 | Esther Liu | Apple M3 (8 Cores) | Apple M3 GPU (integrated) | ~15mins for 2 epochs | 1.0hz on MacBook Air | 
 | Patton Yin | Intel 11900K | RTX 3090 | ~10mins for 60 epochs | 1.5hz on MacBook Air |
+| Helen Chen | Apple M3 (8 Cores) | Apple M3 GPU (integrated) | ~30mins for 2 epochs | 0.4hz on MacBook Pro |
