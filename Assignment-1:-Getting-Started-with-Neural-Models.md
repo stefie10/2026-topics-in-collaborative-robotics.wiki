@@ -11,3 +11,4 @@
 | Patton Yin | Intel 11900K | RTX 3090 | ~10mins for 60 epochs | 1.5hz on MacBook Air |
 | Helen Chen | Apple M3 (8 Cores) | Apple M3 GPU (integrated) | ~30mins for 2 epochs | 0.4hz on MacBook Pro |
 | Jiayu Zhu | 13th Gen Interl(R) Core(TM) i9-13900HX | RTX 4070 | 20s/epoch | FPS=around 15.0 |
+| Wanjia Fu | Apple M1 Pro (10 Cores) | Apple M1 GPU (integrated) | ~12mins for 2 epochs | 1.0hz on MacBook Pro |
