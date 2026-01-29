@@ -21,4 +21,4 @@
 | Eddie Lin | Apple M2 Pro 10 CPU Cores (6P + 4E) | 16 GPU Cores | 5min/epoch * 2 | 1.5hz CPU |
 | Aidan Flaherty | Apple M3 Max (14 Cores) | Apple M3 Max GPU (integrated) | ~10mins for 2 epochs | 2.0hz on MacBook Pro |
 | Adam Lalani | Colab | T4 | ~4 mins | 0.3 hz (CPU) |
-| Jiajie Feng | Apple M4 Pro (14cores) | Apple M4 Pro GPU | 2 mins for 2 epochs in Google Colab A100| 0.0062hz on MacBook Pro |
+| Jiajie Feng | Apple M4 Pro (14cores) | Apple M4 Pro GPU | 2 mins for 2 epochs in Google Colab A100/ 183min for 2epochs on Macbook| 0.0062hz on MacBook Pro |
