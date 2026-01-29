@@ -19,3 +19,4 @@
 | Xiaoyi Liu | Apple M1 Pro | CPU (mps did not work) | ~12mins (2 epochs) | 1.0hz |
 | Haosheng Wang | Intel i7-10875H| CPU | ~12min for 1 epoch | 0.5hz |
 | Eddie Lin | Apple M2 Pro 10 CPU Cores (6P + 4E) | 16 GPU Cores | 5min/epoch * 2 | 1.5hz CPU |
+| Aidan Flaherty | Apple M3 Max (14 Cores) | Apple M3 Max GPU (integrated) | ~10mins for 2 epochs | 2.0hz on MacBook Pro |
