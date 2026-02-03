@@ -14,6 +14,7 @@ What are some advantages of the neural approach?
 * scales well (gets better over time)
 * more flexible & generalization
 * works well w/ natural language (good for semantic safety)
+* jointly represent language, vision, and action in a unified embedding space
 
 What are some disadvantages of the neural approach?
 * Not stable
