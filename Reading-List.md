@@ -17,6 +17,10 @@
 * [ManiSkill](https://www.maniskill.ai/)
 > TLDR: Popular physics simulators for training robotics policies with a digital twin of your robot. All include out of the box examples to mess around with.
 
+## 3D Vision/Perception
+* [A Practical Introduction to Advanced 3D Robot Perception](https://cs.brown.edu/courses/csci2952o/schedule.html)
+> TLDR: Paper reading list from [Srinath Sridhar](http://srinathsridhar.com/) (Brown IVL) course on 3D vision. Focus on modern neural approaches.
+
 # Neural Net Theory Papers
 * [Universal Approximation Theorem](https://en.wikipedia.org/wiki/Universal_approximation_theorem)
 > TLDR :  Neural networks with a certain structure can, in principle, approximate any continuous function to any desired degree of accuracy.
