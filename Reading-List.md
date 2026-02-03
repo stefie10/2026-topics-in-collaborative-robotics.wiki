@@ -1,10 +1,10 @@
-# 1. Robotics - General
+# Robotics - General
 * [[Course: Underactuated Robotics](https://underactuated.csail.mit.edu/)](https://underactuated.csail.mit.edu/)
 > TLDR: MIT Course, focused mainly on classical control. Great video lectures on YouTube.
 * [[Humanities Last Machine](https://www.humanityslastmachine.com/)](https://www.humanityslastmachine.com/)
 > TLDR: Simple overview of robotics hardware, components, and supply chain
 
-# 2. Robotics - Papers
+# Robotics - Papers
 
 ## VLAs
 * [[PI* 0.6$](https://www.pi.website/download/pistar06.pdf)](https://www.pi.website/download/pistar06.pdf)
@@ -44,7 +44,7 @@
 * [[Ego100k](https://huggingface.co/datasets/builddotai/Egocentric-100K)](https://huggingface.co/datasets/builddotai/Egocentric-100K)
 > TLDR: Startup that has gathered 100k hours of egocentric video of people working in factories.
 
-# 3. Neural Net Theory Papers
+# Neural Net Theory/Philosophy Papers
 * [[Universal Approximation Theorem](https://en.wikipedia.org/wiki/Universal_approximation_theorem)](https://en.wikipedia.org/wiki/Universal_approximation_theorem)
 > TLDR: Neural networks with a certain structure can, in principle, approximate any continuous function to any desired degree of accuracy.
 * [[VGG (More layers = better)](https://arxiv.org/abs/1409.1556)](https://arxiv.org/abs/1409.1556)
