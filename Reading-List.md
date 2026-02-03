@@ -21,11 +21,28 @@
 * [A Practical Introduction to Advanced 3D Robot Perception](https://cs.brown.edu/courses/csci2952o/schedule.html)
 > TLDR: Paper reading list from [Srinath Sridhar](http://srinathsridhar.com/) (Brown IVL) course on 3D vision. Focus on modern neural approaches.
 
-## Important Datasets
+## The Data Pyramid
+### On Hardware
 * [Open-X-Embodiment](https://robotics-transformer-x.github.io/)
 * [DROID](https://arxiv.org/abs/2403.12945)
 * [AgiBot World](https://huggingface.co/datasets/agibot-world/AgiBotWorld-Alpha)
 > TLDR: Efforts to collect a big robotics dataset IRL to train generalist policies.
+
+### Handheld Devices
+[UMI](https://umi-gripper.github.io/)
+[Manus Glove](https://www.manus-meta.com/)
+> TLDR: Human data collection devices. Allow easily transferrable demonstrations from human to robot.
+
+### Egocentric Human Hand Data
+[PI Human-to-Robot Skill Transfer](https://www.pi.website/research/human_to_robot)
+> TLDR: Recent result showing that transfer from human videos to robotic tasks emerges in robotic foundation models as we scale up the amount of robot training data
+[EgoMimic](https://egomimic.github.io/)
+[EgoDex](https://arxiv.org/abs/2505.11709)
+> TLDR: More results showing early results learning from human video
+[Ego100k](https://huggingface.co/datasets/builddotai/Egocentric-100K)
+> TLDR: Startup that has gathered 100k hours of egocentric video of people working in factories.
+
+
 
 # Neural Net Theory Papers
 * [Universal Approximation Theorem](https://en.wikipedia.org/wiki/Universal_approximation_theorem)
