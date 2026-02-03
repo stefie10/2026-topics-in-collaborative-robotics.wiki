@@ -29,17 +29,17 @@
 > TLDR: Efforts to collect a big robotics dataset IRL to train generalist policies.
 
 ### Handheld Devices
-[UMI](https://umi-gripper.github.io/)
-[Manus Glove](https://www.manus-meta.com/)
+* [UMI](https://umi-gripper.github.io/)
+* [Manus Glove](https://www.manus-meta.com/)
 > TLDR: Human data collection devices. Allow easily transferrable demonstrations from human to robot.
 
 ### Egocentric Human Hand Data
-[PI Human-to-Robot Skill Transfer](https://www.pi.website/research/human_to_robot)
+* [PI Human-to-Robot Skill Transfer](https://www.pi.website/research/human_to_robot)
 > TLDR: Recent result showing that transfer from human videos to robotic tasks emerges in robotic foundation models as we scale up the amount of robot training data
-[EgoMimic](https://egomimic.github.io/)
-[EgoDex](https://arxiv.org/abs/2505.11709)
+* [EgoMimic](https://egomimic.github.io/)
+* [EgoDex](https://arxiv.org/abs/2505.11709)
 > TLDR: More results showing early results learning from human video
-[Ego100k](https://huggingface.co/datasets/builddotai/Egocentric-100K)
+* [Ego100k](https://huggingface.co/datasets/builddotai/Egocentric-100K)
 > TLDR: Startup that has gathered 100k hours of egocentric video of people working in factories.
 
 
