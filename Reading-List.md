@@ -5,6 +5,10 @@
 > TLDR: Simple overview of robotics hardware, components, and supply chain
 
 # Robotics - Papers
+* [$\pi^* 0.6](https://www.pi.website/download/pistar06.pdf)
+* [GR00T N1](https://arxiv.org/abs/2503.14734)
+* [OpenVLA](https://arxiv.org/abs/2406.09246)
+> TLDR: SOTA/Popular VLA (Vision-Language-Action Models)
 
 # Neural Net Theory Papers
 * [Universal Approximation Theorem](https://en.wikipedia.org/wiki/Universal_approximation_theorem)
