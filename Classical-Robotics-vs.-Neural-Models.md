@@ -15,6 +15,7 @@ What are some advantages of the neural approach?
 * works well w/ natural language (good for semantic safety)
 
 What are some disadvantages of the neural approach?
-* xxx
+* Lack of Guarantees
+* Data Hungry
 * needs lots of data to get going
 * does not guarantee safety (e.g. kinematic safety)
