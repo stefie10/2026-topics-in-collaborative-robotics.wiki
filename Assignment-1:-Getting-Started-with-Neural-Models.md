@@ -25,4 +25,4 @@
 | Yuxin Ni | Apple M1 Max (32 GB) | CPU (mps did not work) | 0:04:49 + 0:04:50 = ~10 mins for 2 epochs | 1.0hz on MacBook Pro|
 | Tabby Oanda | Apple M series | Apple M2 GPU | ~20mins for 2 epochs | ~0.4hz |
 | Jingcheng Ni | Apple M2 pro | Colab T4 GPU | ~76s for 2 epochs | lower than 1hz on MacBook Pro |
-| Jack Woodleigh | AMD 9700x | RTX 3080 | ~1 min for 2 epoch |  0.5 hz | 
+| Jack Woodleigh | AMD 9700x | RTX 3080 | ~1 min for 2 epoch |  0.5 hz on laptop | 
