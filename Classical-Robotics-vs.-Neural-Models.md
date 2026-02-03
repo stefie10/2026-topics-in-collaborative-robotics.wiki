@@ -2,6 +2,9 @@ What are some advantages of the classical approach?
 * More interpretability, safer guarantees, and requires less data
 * limit the size of the problem
 * more interpretable
+* Less compute & faster inference time
+* Develops mathematical tooling, theoretical contribution
+
 
 What are some disadvantages of the classical approach?
 * Hard to adapt/generalize to an unstructured environment
