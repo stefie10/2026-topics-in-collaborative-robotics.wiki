@@ -23,3 +23,4 @@ What are some disadvantages of the neural approach?
 * needs lots of data to get going
 * Requires a lot of labeled data
 * does not guarantee safety (e.g. kinematic safety)
+* less interpretable
