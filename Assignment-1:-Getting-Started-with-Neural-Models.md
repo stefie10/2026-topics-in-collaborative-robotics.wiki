@@ -26,3 +26,4 @@
 | Tabby Oanda | Apple M series | Apple M2 GPU | ~20mins for 2 epochs | ~0.4hz |
 | Jingcheng Ni | Apple M2 pro | Colab T4 GPU | ~76s for 2 epochs | lower than 1hz on MacBook Pro |
 | Jack Woodleigh | AMD 9700x | RTX 3080 | ~1 min for 2 epoch |  0.5 hz on laptop | 
+| Hongyang Du|AMD 7000| RTX4070| 40s | 13 hz on laptop|
