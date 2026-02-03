@@ -12,6 +12,10 @@
 > TLDR: SOTA/Popular VLA (Vision-Language-Action Models)
 
 ## Sim2Real
+* [MuJuCo](https://github.com/google-deepmind/mujoco)
+* [IsaacLab](https://github.com/isaac-sim/IsaacLab)
+* [ManiSkill](https://www.maniskill.ai/)
+> TLDR: Popular physics simulators for training robotics policies. All include out of the box examples to mess around with.
 
 # Neural Net Theory Papers
 * [Universal Approximation Theorem](https://en.wikipedia.org/wiki/Universal_approximation_theorem)
