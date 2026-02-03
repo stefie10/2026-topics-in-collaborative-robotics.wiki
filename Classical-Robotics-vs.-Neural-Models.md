@@ -15,7 +15,7 @@ What are some disadvantages of the classical approach?
 * Sometimes fails to generalize, often limited/overfit to specific data set
 
 What are some advantages of the neural approach?
-* xxx
+* Universal approximation theorem
 * scales well (gets better over time)
 * more flexible & generalization
 * works well w/ natural language (good for semantic safety)
