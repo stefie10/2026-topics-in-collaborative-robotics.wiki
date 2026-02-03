@@ -4,6 +4,7 @@ What are some advantages of the classical approach?
 * more interpretable
 * Less compute & faster inference time
 * Develops mathematical tooling, theoretical contribution
+* faster inference
 
 
 What are some disadvantages of the classical approach?
