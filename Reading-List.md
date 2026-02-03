@@ -21,6 +21,12 @@
 * [A Practical Introduction to Advanced 3D Robot Perception](https://cs.brown.edu/courses/csci2952o/schedule.html)
 > TLDR: Paper reading list from [Srinath Sridhar](http://srinathsridhar.com/) (Brown IVL) course on 3D vision. Focus on modern neural approaches.
 
+## Important Datasets
+[Open-X-Embodiment](https://robotics-transformer-x.github.io/)
+[DROID](https://arxiv.org/abs/2403.12945)
+[AgiBot World](https://huggingface.co/datasets/agibot-world/AgiBotWorld-Alpha)
+> TLDR: Efforts to collect a big robotics dataset IRL to train generalist policies.
+
 # Neural Net Theory Papers
 * [Universal Approximation Theorem](https://en.wikipedia.org/wiki/Universal_approximation_theorem)
 > TLDR :  Neural networks with a certain structure can, in principle, approximate any continuous function to any desired degree of accuracy.
