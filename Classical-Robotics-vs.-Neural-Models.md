@@ -11,6 +11,8 @@ What are some disadvantages of the classical approach?
 * more rigid
 * need to be hand-designed
 * requires parallel dataset with natural language mapped to formal representation
+* Requires heavy mathematical tooling to develop, limits research to a specific group of people
+* Sometimes fails to generalize, often limited/overfit to specific data set
 
 What are some advantages of the neural approach?
 * xxx
