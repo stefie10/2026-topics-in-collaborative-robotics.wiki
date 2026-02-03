@@ -13,3 +13,5 @@
 > TLDR : Main contribution is a thorough evaluation of networks of increasing depth using an architecture with very small (3x3) convolution filters, which shows that a significant improvement on the prior-art configurations can be achieved by pushing the depth to 16-19 weight layers
 * [Double Descent](https://arxiv.org/pdf/1812.11118)
 > TLDR : More data + bigger model override assumptions about bias-variance tradeoff and overfitting. This "double descent" curve subsumes the textbook U-shaped bias-variance trade-off curve by showing how increasing model capacity beyond the point of interpolation results in improved performance.
+* [Platonic Representation Hypothesis](https://arxiv.org/abs/2405.07987)
+> TLDR: When you have a bunch of multimodal data, it seems like they start to converge to a similar underlying model of reality. 
