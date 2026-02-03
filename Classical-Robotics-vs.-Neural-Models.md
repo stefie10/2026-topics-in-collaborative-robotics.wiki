@@ -1,8 +1,10 @@
 What are some advantages of the classical approach?
-* xxx
+* More interpretability, safer guarantees, and requires less data
+* limit the size of the problem
 
 What are some disadvantages of the classical approach?
-* xxx
+* Hard to adapt/generalize to an unstructured environment
+* more rigid
 
 What are some advantages of the neural approach?
 * xxx
