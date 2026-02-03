@@ -1,7 +1,8 @@
 # Robotics - General
 * [Course: Underactuated Robotics](https://underactuated.csail.mit.edu/)
 > TLDR : MIT Course, focused mainly on classical control
-* [Robotics Parts & Supply Chain Overview](https://www.humanityslastmachine.com/)
+* [Humanities Last Machine](https://www.humanityslastmachine.com/)
+> TLDR: Simple overview of robotics hardware, components, and supply chain
 
 # Robotics - Papers
 
