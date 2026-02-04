@@ -27,3 +27,4 @@
 | Jingcheng Ni | Apple M2 pro | Colab T4 GPU | ~76s for 2 epochs | lower than 1hz on MacBook Pro |
 | Jack Woodleigh | AMD 9700x | RTX 3080 | ~1 min for 2 epoch |  0.5 hz on laptop | 
 | Hongyang Du|AMD 7000| RTX4070| 40s | 13 hz on laptop|
+| Yumian Cui| Apple M1 Pro (8-cores)| GPU on chip (mps didn't work)| CPT locally est 1.5-2 hrs for 2 epochs, Google Colab T4 GPU in 1.5-2 min | 0.2-0.25 Hz|
