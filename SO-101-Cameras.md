@@ -2,6 +2,6 @@ We need to decide what cameras to get for the SO 101.  Please add rows to the Pu
 
 | Camera (link and model)      | Price    | Frame rate (Hz)      |  Resolution   | RGB/Depth/both?  |  Notes                           |
 | :---                         | ----:    |  ----:               | :---          | :---             | :---
-| Intel RealSense D435         |          |                      |               |                  |                                  |
-| Intel RealSense D415         |          |                      |               |                  |                                  |
+| Intel RealSense D435         |  ~$400   |          30          |Depth 1280×720; RGB 1920×1080|  Both  |        USB‑C                 |
+| Intel RealSense D415         |  ~$400   |          30          |Depth 1280×720; RGB 1920×1080|  Both  |        USB‑C                 |                             |
 | ????                         |
