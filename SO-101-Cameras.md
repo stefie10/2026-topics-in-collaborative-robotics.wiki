@@ -5,5 +5,5 @@ We need to decide what cameras to get for the SO 101.  Please add rows to the Pu
 | Intel RealSense D435         |  ~$400   |          30          |Depth 1280×720; RGB 1920×1080|  Both  |        USB‑C                 |
 | Intel RealSense D415         |  ~$400   |          30          |Depth 1280×720; RGB 1920×1080|  Both  |        USB‑C                 | 
 | Astra 2                      |  ~$350   |          30          |Depth 1600×1200; RGB 1920×1080|  Both  |        USB‑C                 |                              
-|[Orbbec Gemini 305](tore.orbbec.com/products/gemini-305) | $229 | Depth 30; RGB 60 ｜ Depth 1280x800; RGB 1280x800 | Both | USB‑C |
+|[Orbbec Gemini 305](tore.orbbec.com/products/gemini-305) | $229 | Depth 30; RGB 60 | Depth 1280x800; RGB 1280x800 | Both | USB‑C |
 | ????                         |
