@@ -9,3 +9,7 @@ Theses are some fast-and-loose project ideas to consider - feel free to add your
 * Make Spot or another mobile robot yield space like a horse.  Midterm exam:  Demonstrate/evaluate person tracking on Spot with off the shelf tools.  Final exam:  Make Spot walk out of the way if a person approaches with a rule-based framework.  Consider whether to do in simulation or real first. 
 
 * Implement equivariant diffusion on S101.  Midterm - demonstrate regular diffusion from LeRobot.  Final - demonstrate equidiff, reproduce results from the paper. 
+
+* Make multiple SO101 create a shadow art projection. Midterm:  Final: 
+
+* 
