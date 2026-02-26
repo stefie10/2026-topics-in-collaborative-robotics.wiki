@@ -12,4 +12,4 @@ Theses are some fast-and-loose project ideas to consider - feel free to add your
 
 * Make multiple SO101 create a shadow art projection. Midterm:  Final: 
 
-* 
+* Adapt the Hierarchical Reasoning Model architecture (https://arxiv.org/pdf/2506.21734) for real-world sequential object manipulation and/or navigation via latent space reasoning (Aidan Flaherty)
