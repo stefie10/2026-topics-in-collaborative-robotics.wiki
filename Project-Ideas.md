@@ -22,4 +22,4 @@ Theses are some fast-and-loose project ideas to consider - feel free to add your
 
 * A robot arm that follows your arm! You can use human recognition models (like MediaPipe) to extract human motions and write a script so that your arm moves with you. The challenging part is that the robot arm and the human arm have different kinematic structures. You need to figure out how to fill the gap! (Mingxi)
 
-* A welcoming robot for the robotics lab! Can you train a robot to greet people entering the robotics lab? You will need to build a pipeline that allows the robot to recognize and track people and speak through a speaker!
+* A welcoming robot for the robotics lab! Can you train a robot to greet people entering the robotics lab? You will need to build a pipeline that allows the robot to recognize and track people and speak through a speaker! (Mingxi)
