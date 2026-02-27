@@ -13,3 +13,12 @@ Theses are some fast-and-loose project ideas to consider - feel free to add your
 * Make multiple SO101 create a shadow art projection. Midterm:  Final: 
 
 * Adapt the Hierarchical Reasoning Model architecture (https://arxiv.org/pdf/2506.21734) for real-world sequential object manipulation and/or navigation via latent space reasoning (Aidan Flaherty)
+
+* Control the arm with language/emotion. Use an off-the-shelf speech recognition like Whisper (https://openai.com/index/whisper/) so that you can command your robot to do different skills, which can be learned via diffusion policy or ACT. You can also hard-code some skills. For example,  your robot can understand "I want one M&M" and "give me a bag of Skittles" and it will grasp the right one from the corresponding box. Following the same logic, you can ask the robot to read your face and give you different things depending on your mood! (Mingxi)
+
+* How do different ways of control affect robot learning? There are several ways to control your robot arm, such as absolute end-effector control, relative end-effector control, and joint control. A robot policy can learn to output different control signals, and they may have different effects on the policy performance. Collect some robot trajectories and train your robot with different control modes. Find out which one is more "generalizable", more "robust", or "easier to learn". (Mingxi)
+
+* How does data augmentation affect robot learning? To improve the robustness of learning-based robot policies, people usually do data augmentation, such as image rotation, color randomization, random cropping, etc. How do these techniques affect the final outcome of the learned policy? (Mingxi)
+
+* A robot arm that follows your arm! You can use human recognition models (like MediaPipe) to extract human motions and write a script so that your arm moves with you. The challenging part is that the robot arm and the human arm have different kinematic structures. You need to figure out how to fill the gap! (Mingxi)
+
