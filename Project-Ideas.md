@@ -23,3 +23,9 @@ Theses are some fast-and-loose project ideas to consider - feel free to add your
 * A robot arm that follows your arm! You can use human recognition models (like MediaPipe) to extract human motions and write a script so that your arm moves with you. The challenging part is that the robot arm and the human arm have different kinematic structures. You need to figure out how to fill the gap! (Mingxi)
 
 * A welcoming robot for the robotics lab! Can you train a robot to greet people entering the robotics lab? You will need to build a pipeline that allows the robot to recognize and track people and speak through a speaker! (Mingxi)
+
+* How can a robot dance beside a human dancer? Its structure is different from the human body, but could it move in a reasonable/aesthetic way? How could we quantify that? (Jason, inspired by the SPOT dance shown in the course introduction)
+
+* If a robot could dance to a human dancer, could it learn something useful from human videos? E.g. learn to arrange items following a human demo (Jason)
+
+* If a robot could learn useful moves from humans, could it learn in a similar way to a smarter robot next to it? (Robot teaching robot by demonstration) (Jason)
