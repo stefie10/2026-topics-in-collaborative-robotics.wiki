@@ -29,3 +29,5 @@ Theses are some fast-and-loose project ideas to consider - feel free to add your
 * If a robot could dance to a human dancer, could it learn something useful from human videos? E.g. learn to arrange items following a human demo (Jason)
 
 * If a robot could learn useful moves from humans, could it learn in a similar way to a smarter robot next to it? (Robot teaching robot by demonstration) (Jason)
+
+* Jigsaw Puzzle Helper: A collaborative robot to assist humans with assembly. Midterm: Detect piece orientation (face-up v.s. face-down) and flip face-down pieces. Final: Categorize pieces based on color, texture, and shape (ins and outs), etc. 
