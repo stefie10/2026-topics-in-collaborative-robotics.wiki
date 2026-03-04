@@ -10,7 +10,7 @@ Theses are some fast-and-loose project ideas to consider - feel free to add your
 
 * Implement equivariant diffusion on S101.  Midterm - demonstrate regular diffusion from LeRobot.  Final - demonstrate equidiff, reproduce results from the paper. 
 
-* Make multiple SO101 create a shadow art projection. Midterm:  Final: 
+* Make multiple SO101 create a shadow art projection. Midterm - 3d robot pose to 2d shadow projection. Final - demonstrate language instruction -> shape -> robot pose -> shadow. (Ivy)
 
 * Adapt the Hierarchical Reasoning Model architecture (https://arxiv.org/pdf/2506.21734) for real-world sequential object manipulation and/or navigation via latent space reasoning (Aidan Flaherty)
 
