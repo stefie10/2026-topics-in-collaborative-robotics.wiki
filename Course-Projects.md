@@ -13,3 +13,4 @@ Please add a link to your project proposal here.
 ](https://drive.google.com/file/d/1oJ2PV4LEzath2ALspFKQhG7z-wk1-jdO/view?usp=sharing), Haodong Zhang, Haosheng Wang
 
 * [PuzzleMate: A Collaborative Robot for Jigsaw Puzzle Assistance](https://docs.google.com/document/d/1nMpd0mEieu9W-SsYCLNeK_4pDs7_pCgulWEWJ3yoX6s/edit?usp=sharing), Yuxin Ni, Yumian Cui
+* [Latent Space Goal Decomposition with Hierarchical Reasoning Models](https://docs.google.com/document/d/1rLQIEMLXFpUBRsS8RITqa4t70IJl4mcxVx0wmswvsng/edit?usp=sharing), Aidan Flaherty
