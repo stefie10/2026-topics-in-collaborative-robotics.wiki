@@ -15,3 +15,4 @@ Please add a link to your project proposal here.
 * [PuzzleMate: A Collaborative Robot for Jigsaw Puzzle Assistance](https://docs.google.com/document/d/1nMpd0mEieu9W-SsYCLNeK_4pDs7_pCgulWEWJ3yoX6s/edit?usp=sharing), Yuxin Ni, Yumian Cui
 * [Latent Space Goal Decomposition with Hierarchical Reasoning Models](https://docs.google.com/document/d/1rLQIEMLXFpUBRsS8RITqa4t70IJl4mcxVx0wmswvsng/edit?usp=sharing), Aidan Flaherty
 * [Dynamic Touch Sensing Without Tactile Sensors](https://docs.google.com/document/d/1I8wFsCuX_bGwimZ4X6z8bS0PWQNAkIjaVQrsyWonJf8/edit?tab=t.0), Julia(Wanjia) Fu, Esther Liu, Patton Yin
+* [Incorporating 3D Geometric Representation into Vision-Language-Action Models](https://docs.google.com/document/d/1g8qeC-tVMDCsbj8W7jSbsh7ymOMMs98QlL33CChbHLQ/edit?tab=t.0), Jack Woodleigh, Teo Zhi Hao, Madeleine Fenner
