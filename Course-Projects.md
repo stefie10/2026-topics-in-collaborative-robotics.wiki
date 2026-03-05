@@ -7,3 +7,5 @@ Please add a link to your project proposal here.
 ](https://docs.google.com/document/d/1eK2jooBRr5E3wwEjGgZ4ZYLUz5JVRt8gln5JZ4WOmLU/edit?usp=sharing), Jay Grieve, Kenichi Maeda
 * [Gaze oriented object search in simulation
 ](https://docs.google.com/document/d/1A5z1DGu7amx9fNhrG6t3uP260YtUP9zaMMq3rPHKtMo/edit?usp=sharing), Simin Liu, Sophia Yang, Weihan(Helen) Chen
+* [Multimodal VLA-Driven Autonomous Tabletop Block Assembly Robot
+](https://docs.google.com/document/d/1HyPl1-Kvcab8w8JAEOCNhrmrlu03dPlTAKfXOLLUYbQ/edit?tab=t.0), Xinye Yang, Ziqi Zhang
