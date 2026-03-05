@@ -11,3 +11,5 @@ Please add a link to your project proposal here.
 ](https://docs.google.com/document/d/1HyPl1-Kvcab8w8JAEOCNhrmrlu03dPlTAKfXOLLUYbQ/edit?tab=t.0), Xinye Yang, Ziqi Zhang
 * [Multi-Robot Cooperation with Shared and Sequential World Model
 ](https://drive.google.com/file/d/1oJ2PV4LEzath2ALspFKQhG7z-wk1-jdO/view?usp=sharing), Haodong Zhang, Haosheng Wang
+
+* [PuzzleMate: A Collaborative Robot for Jigsaw Puzzle Assistance](https://docs.google.com/document/d/1nMpd0mEieu9W-SsYCLNeK_4pDs7_pCgulWEWJ3yoX6s/edit?usp=sharing), Yuxin Ni, Yumian Cui
